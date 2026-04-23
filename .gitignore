@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database
+asot.db
+test_asot.db
+
+# Visualization
+*.dot
+*.png
+
+# OS
+.DS_Store

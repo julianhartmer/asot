@@ -1,6 +1,10 @@
+// Header comment
 #include <stdio.h>
+/**
+ * Main function
+ */
 
 int main() {
-    printf("Welcome to the ASTOS demo!\n");
-    return 0;
+  printf("Comments are preserved!n");
+  return 0;
 }
